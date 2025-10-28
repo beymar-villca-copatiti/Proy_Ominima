@@ -1,0 +1,8 @@
+Buscando botones de tres puntos en ClientDetailPage...
+
+Los botones de MoreVertical probablemente estén en:
+1. Headers de cards/secciones
+2. Items de listas/ejercicios
+3. Elementos de programas/comidas
+
+Voy a implementar el dropdown para los botones de Entraînement y Alimentation

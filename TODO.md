@@ -1,0 +1,4 @@
+- [x] Prepare measurement data: sort by measure_date, map to chart format with active checks (set to null if inactive for fields with \_active)
+- [x] Fix the chart: remove the incorrect map over measurement, set data to prepared array
+- [x] Update XAxis dataKey to "date"
+- [x] Ensure Lines handle null values (Recharts skips them)
